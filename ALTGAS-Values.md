@@ -1,0 +1,1 @@
+## About the values ​​of the ALTGAS platform
